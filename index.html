@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ethan Paysage</title>
+<meta name="claude:search" content="Site vitrine de paysagiste haut de gamme : piscines, spas, clôtures et portails, allées en gravier, dalles et enrobé, terrasses, pergolas et jardins. Menu fixe par catégorie, diaporama animé, galeries avec descriptions détaillées, agrandissement des photos et formulaire de devis. Ambiance vert profond, pierre claire et laiton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan : colonne éditoriale ivoire, blocs vert forêt, laiton en accent unique ; titres Cormorant, texte Hanken */
+:root{--ink:#12201a;--moss:#2c4535;--paper:#f8f4ea;--sand:#ece5d4;--brass:#a8814a;--aqua:#2a8c9a;--line:rgba(18,32,26,.16);--disp:"Cormorant Garamond","Times New Roman",serif;--body:"Hanken Grotesk",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--body)}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+h1,h2,h3{font-family:var(--disp);font-weight:500;text-wrap:balance;margin:0;line-height:1.05}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px clamp(16px,4vw,48px);background:rgba(248,244,234,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);transition:padding .3s}
+.top.sm{padding-block:8px}
+.brand{font:500 1.7rem/1 var(--disp);letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.brand em{color:var(--brass);font-style:italic}
+.tabs{display:flex;gap:clamp(8px,2.4vw,34px);list-style:none;margin:0;padding:0}
+.tabs a{position:relative;display:block;padding:8px 2px;text-decoration:none;font-size:.78rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase}
+.tabs a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--brass);transition:right .35s}
+.tabs a:hover::after,.tabs a.on::after{right:0}
+.tabs a.on{color:var(--brass)}
+.cta{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;padding:11px 20px;background:var(--ink);color:var(--paper);transition:background .3s}
+.cta:hover{background:var(--brass)}
+@media (max-width:860px){.top{flex-wrap:wrap;gap:4px 12px;padding-block:10px}.cta{display:none}.tabs{order:3;width:100%;justify-content:space-between}.tabs a{font-size:.7rem;letter-spacing:.12em}}
+</style>
+<header class="top" id="top">
+<a class="brand" href="#accueil">Ethan <em>Paysage</em></a>
+<nav aria-label="Catégories"><ul class="tabs">
+<li><a href="#piscines" data-s="piscines">Piscines</a></li>
+<li><a href="#clotures" data-s="clotures">Clôtures</a></li>
+<li><a href="#allees" data-s="allees">Allées</a></li>
+<li><a href="#jardins" data-s="jardins">Jardins</a></li>
+</ul></nav>
+<a class="cta" href="#devis">Demander un devis</a>
+</header>
+
+<style>
+.hero{background:var(--ink);color:var(--paper);padding:clamp(120px,15vh,150px) clamp(16px,4vw,48px) 56px;overflow:hidden}
+.hero-in{max-width:1280px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,72px);align-items:center}
+.eyebrow{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);font-weight:500}
+.hero h1{font-size:clamp(3rem,7.4vw,6.6rem);font-weight:300;margin:18px 0 22px}
+.hero h1 em{color:var(--brass);font-style:italic;font-weight:300}
+.hero p{max-width:46ch;color:rgba(248,244,234,.78);font-size:1.06rem;margin:0 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:14px}
+.b1,.b2{display:inline-block;padding:15px 28px;font-size:.78rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;transition:.3s}
+.b1{background:var(--brass);color:var(--ink)}.b1:hover{background:var(--paper)}
+.b2{border:1px solid rgba(248,244,234,.4)}.b2:hover{border-color:var(--brass);color:var(--brass)}
+.frame{position:relative;aspect-ratio:4/5;max-height:640px;width:100%;overflow:hidden;border-radius:240px 240px 4px 4px}
+.frame .s{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease}
+.frame .s.on{opacity:1}
+.frame .s img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
+.frame .s.on img{animation:kb 9s ease-out forwards}
+@keyframes kb{to{transform:scale(1.14) translate(-1.5%,-1%)}}
+.frame::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(18,32,26,.55));pointer-events:none}
+.dots{position:absolute;z-index:2;left:0;right:0;bottom:18px;display:flex;justify-content:center;gap:8px}
+.dots button{width:34px;height:3px;border:0;padding:0;background:rgba(248,244,234,.35);cursor:pointer;position:relative;overflow:hidden}
+.dots button.on::after{content:"";position:absolute;inset:0;background:var(--brass);transform-origin:left;animation:fill 6s linear forwards}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.stats{max-width:1280px;margin:56px auto 0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(248,244,234,.18)}
+.stats div{padding:24px 16px 0 0}
+.stats b{display:block;font:300 clamp(2.2rem,4vw,3.4rem)/1 var(--disp);color:var(--brass)}
+.stats span{font-size:.82rem;color:rgba(248,244,234,.7)}
+@media (max-width:860px){.hero-in{grid-template-columns:1fr}.frame{max-height:480px;aspect-ratio:1}.stats{grid-template-columns:1fr 1fr}.stats div{padding-bottom:12px}}
+</style>
+<section class="hero" id="accueil">
+<div class="hero-in">
+<div>
+<span class="eyebrow">Paysagiste · Piscines · Aménagements</span>
+<h1>L'art de vivre <em>dehors</em></h1>
+<p>Nous dessinons et construisons des jardins, des piscines, des allées et des clôtures qui font de chaque extérieur un lieu de vie. Chaque chantier est conçu sur mesure, de l'esquisse à la dernière plantation.</p>
+<div class="btns"><a class="b1" href="#piscines">Découvrir nos réalisations</a><a class="b2" href="#devis">Parler de mon projet</a></div>
+</div>
+<div class="frame" id="slides" aria-label="Diaporama de réalisations">
+<div class="s on"><img src="img/piscine-famille.jpg" alt="Piscine et terrasse en bois"></div>
+<div class="s"><img src="img/allee-gravier.jpg" alt="Allée de gravier courbe"></div>
+<div class="s"><img src="img/pergola.jpg" alt="Pergola bioclimatique"></div>
+<div class="s"><img src="img/piscine-naturelle.jpg" alt="Piscine naturelle"></div>
+<div class="dots" id="dots"></div>
+</div>
+</div>
+<div class="stats">
+<div><b>25 ans</b><span>d'expérience en aménagement extérieur</span></div>
+<div><b>1 200+</b><span>jardins et piscines réalisés</span></div>
+<div><b>10 ans</b><span>de garantie sur les ouvrages</span></div>
+<div><b>1 seul</b><span>interlocuteur, du plan à la livraison</span></div>
+</div>
+</section>
+
+<style>
+.band{background:var(--brass);color:var(--ink);overflow:hidden;white-space:nowrap;padding:14px 0}
+.band div{display:inline-block;animation:mq 38s linear infinite;font:italic 500 1.5rem var(--disp)}
+.band span{margin:0 28px}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="band" aria-hidden="true"><div><span>Piscines</span>·<span>Spas</span>·<span>Clôtures</span>·<span>Portails</span>·<span>Allées</span>·<span>Terrasses</span>·<span>Pergolas</span>·<span>Jardins</span>·<span>Éclairage</span>·<span>Arrosage</span>·<span>Piscines</span>·<span>Spas</span>·<span>Clôtures</span>·<span>Portails</span>·<span>Allées</span>·<span>Terrasses</span>·<span>Pergolas</span>·<span>Jardins</span>·<span>Éclairage</span>·<span>Arrosage</span>·</div></div>
+
+<style>
+.sec{padding:clamp(72px,10vw,130px) clamp(16px,4vw,48px) 20px;scroll-margin-top:60px}
+.sec-in{max-width:1280px;margin:auto}
+.head{display:grid;grid-template-columns:auto 1fr;gap:12px clamp(20px,4vw,56px);align-items:end;margin-bottom:clamp(32px,5vw,64px);padding-bottom:28px;border-bottom:1px solid var(--line)}
+.num{font:300 clamp(4rem,10vw,8rem)/.8 var(--disp);color:var(--brass);font-style:italic}
+.head h2{font-size:clamp(2.6rem,6vw,5rem);font-weight:400}
+.head p{grid-column:2;margin:0;max-width:62ch;color:rgba(18,32,26,.75)}
+@media (max-width:640px){.head{grid-template-columns:1fr}.head p{grid-column:1}}
+.grid{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:dense;gap:clamp(36px,5vw,64px) clamp(20px,3vw,40px)}
+.card{display:flex;flex-direction:column;gap:20px;min-width:0}
+.card.wide{grid-column:1/-1;flex-direction:row;gap:clamp(20px,3vw,48px);align-items:center}
+.card.wide.rev{flex-direction:row-reverse}
+.card.wide .ph{flex:1.25;aspect-ratio:16/10}
+.card.wide .cap{flex:1}
+.ph{position:relative;display:block;width:100%;padding:0;border:0;cursor:zoom-in;overflow:hidden;aspect-ratio:4/3;background:var(--sand)}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.07)}
+.zoom{position:absolute;right:14px;bottom:14px;padding:7px 14px;background:rgba(248,244,234,.92);font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;transform:translateY(8px);opacity:0;transition:.4s}
+.ph:hover .zoom,.ph:focus-visible .zoom{opacity:1;transform:none}
+.kick{font-size:.7rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.cap h3{font-size:clamp(1.7rem,2.6vw,2.3rem);margin:8px 0 12px}
+.cap p{margin:0 0 16px;color:rgba(18,32,26,.82)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 18px}
+.chips li{font-size:.76rem;padding:5px 12px;border:1px solid var(--line);border-radius:99px}
+.spec{display:flex;gap:28px;margin:0;padding-top:14px;border-top:1px solid var(--line)}
+.spec dt{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(18,32,26,.55)}
+.spec dd{margin:2px 0 0;font:500 1.15rem var(--disp)}
+.rv{transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.rv.pre{transform:translateY(36px)}
+@media (max-width:820px){.grid{grid-template-columns:1fr}.card.wide,.card.wide.rev{flex-direction:column;align-items:stretch}.card.wide .ph{aspect-ratio:4/3;flex:none}}
+.pool-wave{height:46px;margin:0 calc(-1 * clamp(16px,4vw,48px));margin-top:-1px;color:var(--aqua);opacity:.9}
+</style>
+
+<section class="sec" id="piscines"><div class="sec-in">
+<div class="head"><span class="num">01</span><h2>Piscines &amp; spas</h2><p>Bassin maçonné, piscine naturelle, spa de terrasse ou simple entretien : nous concevons l'eau comme le cœur du jardin, avec des matériaux nobles, une filtration discrète et une prise en charge complète après la livraison.</p></div>
+<div class="grid">
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/piscine-famille.jpg" data-cap="Piscine familiale et plage bois" aria-label="Agrandir : Piscine familiale et plage bois"><img src="img/piscine-famille.jpg" alt="Piscine avec terrasse en bois et famille" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Piscine maçonnée · Terrasse composite</span><h3>Piscine familiale et plage bois</h3><p>Un bassin rectangulaire aux lignes pures, bordé de margelles en pierre reconstituée sable. La terrasse en lames de composite gris ne chauffe pas sous les pieds et ne demande aucun entretien. Autour, bananiers, graminées et romarins en pleine terre créent un écran vert contre le vis-à-vis, pour des après-midis où les enfants nagent pendant que les grands-parents prennent le soleil à l'ombre légère du mobilier.</p><ul class="chips"><li>Margelles pierre</li><li>Terrasse composite</li><li>Éclairage LED</li><li>Filtration silencieuse</li></ul><dl class="spec"><div><dt>Délai</dt><dd>8 à 10 semaines</dd></div><div><dt>Garantie</dt><dd>10 ans structure</dd></div></dl></div>
+</article>
+<article class="card wide rv">
+<button class="ph" type="button" data-full="img/piscine-naturelle.jpg" data-cap="Bassin naturel à fond de sable" aria-label="Agrandir : Bassin naturel à fond de sable"><img src="img/piscine-naturelle.jpg" alt="Piscine naturelle vue du dessus" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Baignade naturelle · Forme libre</span><h3>Bassin naturel à fond de sable</h3><p>Une piscine qui épouse le jardin plutôt que de le contredire. Contour organique, plage douce en pente progressive, revêtement minéral clair rehaussé de veines sombres qui rappellent un lit de rivière. Une cascade en pierre brasse l'eau, des galets et des coussins de lin invitent à rester. L'eau est filtrée par des procédés biologiques, sans odeur de chlore, avec un bain aussi doux qu'au lac.</p><ul class="chips"><li>Zéro chlore</li><li>Plage immergée</li><li>Cascade en pierre</li><li>Plantes filtrantes</li></ul><dl class="spec"><div><dt>Délai</dt><dd>12 à 14 semaines</dd></div><div><dt>Surface</dt><dd>jusqu'à 60 m²</dd></div></dl></div>
+</article>
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/spa.jpg" data-cap="Spa 6 places au pied de la longère" aria-label="Agrandir : Spa 6 places au pied de la longère"><img src="img/spa.jpg" alt="Spa dans une cour en pierre" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Spa encastré · Cour en pierre</span><h3>Spa 6 places au pied de la longère</h3><p>Dans la cour d'une maison en pierre, un spa de six places habillé de composite gris trouve sa place entre terrasse en dalles et gravillons lavés. Sièges ergonomiques, jets orientés par zone, éclairage d'ambiance et couverture isolante : on l'utilise en toute saison. Une voile d'ombrage terracotta tamise le soleil d'été, et les fauteuils orange réchauffent le décor.</p><ul class="chips"><li>Hydromassage</li><li>Couverture isolante</li><li>Voile d'ombrage</li><li>Chauffage rapide</li></ul><dl class="spec"><div><dt>Délai</dt><dd>3 à 5 semaines</dd></div><div><dt>Capacité</dt><dd>6 personnes</dd></div></dl></div>
+</article>
+<article class="card wide rev rv">
+<button class="ph" type="button" data-full="img/entretien.jpg" data-cap="Un technicien qui s&#x27;occupe de tout" aria-label="Agrandir : Un technicien qui s&#x27;occupe de tout"><img src="img/entretien.jpg" alt="Technicien analysant l&#x27;eau d&#x27;une piscine" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Entretien & traitement de l'eau</span><h3>Un technicien qui s'occupe de tout</h3><p>Analyse du pH, du taux de désinfectant et de la stabilité de l'eau, relevés consignés sur tablette, nettoyage des paniers et du fond, contrôle du local technique. Nos contrats prévoient un passage régulier, la mise en route de printemps et l'hivernage, pour retrouver chaque année une eau limpide sans y penser. En cas de souci, vous êtes rappelé sous 48 heures.</p><ul class="chips"><li>Passage mensuel</li><li>Mise en route</li><li>Hivernage</li><li>Dépannage 48 h</li></ul><dl class="spec"><div><dt>Formule</dt><dd>À partir de 1 passage/mois</dd></div><div><dt>Engagement</dt><dd>Sans durée minimale</dd></div></dl></div>
+</article>
+</div></div></section>
+
+<style>
+.mats{margin:clamp(40px,6vw,72px) 0 0;padding:clamp(24px,4vw,48px);background:var(--ink);color:var(--paper)}
+.mats h3{font-size:clamp(1.7rem,3vw,2.6rem);font-weight:400;margin-bottom:6px}
+.mats p{margin:0 0 24px;color:rgba(248,244,234,.7);max-width:60ch}
+.mats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.mats li{display:flex;flex-direction:column;gap:10px;font-size:.8rem}
+.mats i{display:block;aspect-ratio:1;border-radius:2px;transition:transform .5s}
+.mats li:hover i{transform:translateY(-6px) rotate(-2deg)}
+.m1{background:linear-gradient(135deg,#3a4147,#262b30)}
+.m2{background:repeating-linear-gradient(90deg,#c69a62 0 9px,#b78a54 9px 11px,#d2a870 11px 20px)}
+.m3{background:repeating-linear-gradient(90deg,#9c9a94 0 12px,#8a8882 12px 14px)}
+.m4{background:radial-gradient(circle at 30% 30%,#4a4f55,#1d2024)}
+.m5{background:radial-gradient(circle at 20% 20%,#e9cf9a 2px,transparent 3px) 0 0/11px 11px,radial-gradient(circle at 60% 60%,#d3b074 2px,transparent 3px) 0 0/9px 9px,#cfa966}
+.m6{background:linear-gradient(135deg,#e9dfc8,#d6c9aa)}
+@media (max-width:760px){.mats ul{grid-template-columns:repeat(3,1fr)}}
+</style>
+<section class="sec" id="clotures"><div class="sec-in">
+<div class="head"><span class="num">02</span><h2>Clôtures &amp; portails</h2><p>Protéger sans fermer. Du brise-vue en bois vivant au portail découpé au laser, nos clôtures dessinent la limite du jardin, protègent des regards et signent l'entrée de la maison.</p></div>
+<div class="grid">
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/cloture-bois.jpg" data-cap="Clôture à lames étagées, sommet en créneaux" aria-label="Agrandir : Clôture à lames étagées, sommet en créneaux"><img src="img/cloture-bois.jpg" alt="Clôture en bois devant un potager" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Clôture bois · Brise-vue</span><h3>Clôture à lames étagées, sommet en créneaux</h3><p>Des lames de douglas de 1,80 m posées en quinconce, dont les sommets décalés dessinent une silhouette vivante en haut du jardin. La clôture protège un potager de tomates des regards et du vent, tout en laissant filer la lumière. Bois traité autoclave classe 4 : il grisera naturellement, ou se protège d'une lasure miel pour garder son ton chaleureux.</p><ul class="chips"><li>Douglas classe 4</li><li>Hauteur 1,80 m</li><li>Pose sur plots béton</li><li>Lasure en option</li></ul><dl class="spec"><div><dt>Délai</dt><dd>1 à 2 semaines</dd></div><div><dt>Garantie</dt><dd>10 ans anti-pourriture</dd></div></dl></div>
+</article>
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/portail.jpg" data-cap="Portail anthracite à motif ajouré découpé au laser" aria-label="Agrandir : Portail anthracite à motif ajouré découpé au laser"><img src="img/portail.jpg" alt="Portail aluminium anthracite ajouré" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Portail battant · Aluminium</span><h3>Portail anthracite à motif ajouré découpé au laser</h3><p>Un portail à deux vantaux en aluminium thermolaqué anthracite, dont la partie haute s'ouvre sur un motif cristallin découpé au laser. Les lignes en biais animent la façade, la lumière traverse le dessin et crée un jeu d'ombres sur l'allée. Les piliers en enduit clair portent la numérotation et la motorisation, pilotable depuis le smartphone ou la télécommande.</p><ul class="chips"><li>Motorisation</li><li>Visiophone</li><li>Laquage RAL au choix</li><li>Cellules de sécurité</li></ul><dl class="spec"><div><dt>Délai</dt><dd>4 à 6 semaines</dd></div><div><dt>Garantie</dt><dd>15 ans laquage</dd></div></dl></div>
+</article>
+</div>
+<div class="mats rv"><h3>Le choix des matières</h3><p>Chaque clôture, allée ou terrasse se décline dans une palette de matériaux sélectionnés pour leur tenue dans le temps. Nous apportons des échantillons à domicile.</p><ul><li><i class="m1"></i><span>Aluminium anthracite</span></li><li><i class="m2"></i><span>Douglas autoclave</span></li><li><i class="m3"></i><span>Composite gris</span></li><li><i class="m4"></i><span>Ardoise</span></li><li><i class="m5"></i><span>Gravier doré</span></li><li><i class="m6"></i><span>Pierre reconstituée</span></li></ul></div>
+</div></section>
+
+<section class="sec" id="allees"><div class="sec-in">
+<div class="head"><span class="num">03</span><h2>Allées &amp; accès</h2><p>La première chose que l'on voit et que l'on foule. Gravier stabilisé, dalles, ardoise ou enrobé : nous posons des allées perméables, drainées, bien bordurées, qui restent belles après dix hivers.</p></div>
+<div class="grid">
+<article class="card wide rv">
+<button class="ph" type="button" data-full="img/allee-gravier.jpg" data-cap="Grande allée de gravier clair, bordure granite" aria-label="Agrandir : Grande allée de gravier clair, bordure granite"><img src="img/allee-gravier.jpg" alt="Allée de gravier devant une maison en pierre" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Gravier stabilisé · Courbe d'accès</span><h3>Grande allée de gravier clair, bordure granite</h3><p>Une courbe généreuse qui amène jusqu'à la longère de pierre et de brique. Le gravier roulé beige est posé sur un stabilisateur alvéolaire : il reste en place, supporte le passage des voitures et ne laisse ni ornières ni flaques. Une bordure fine en granit gris sépare l'allée de la pelouse, et un muret en pierre sèche accompagne le virage. Le bruit des pas sur le gravier fait partie du charme.</p><ul class="chips"><li>Gravier roulé 6/10</li><li>Stabilisateur alvéolaire</li><li>Bordure granit</li><li>Drainage intégré</li></ul><dl class="spec"><div><dt>Délai</dt><dd>1 à 3 semaines</dd></div><div><dt>Entretien</dt><dd>Un ratissage par an</dd></div></dl></div>
+</article>
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/allee-dalles.jpg" data-cap="Cheminement de dalles noires dans un lit clair" aria-label="Agrandir : Cheminement de dalles noires dans un lit clair"><img src="img/allee-dalles.jpg" alt="Dalles d&#x27;ardoise et gravillons" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Dalles d'ardoise · Gravillons</span><h3>Cheminement de dalles noires dans un lit clair</h3><p>Des dalles d'ardoise noire rectangulaires, posées en pas japonais dans un gravillon doré. Le contraste est net, graphique, et le chemin reste perméable à la pluie. Une bordure en pierre grise le cadre, de grands pots bleu-vert accueillent un cordyline pourpre et un olivier, et un paillage d'ardoise pilée habille les pieds des plantes.</p><ul class="chips"><li>Ardoise naturelle</li><li>Sol perméable</li><li>Paillage minéral</li><li>Antidérapant</li></ul><dl class="spec"><div><dt>Délai</dt><dd>1 semaine</dd></div><div><dt>Pose</dt><dd>Sur lit de sable stabilisé</dd></div></dl></div>
+</article>
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/allee-enrobe.jpg" data-cap="Accès en enrobé et massifs sculptés" aria-label="Agrandir : Accès en enrobé et massifs sculptés"><img src="img/allee-enrobe.jpg" alt="Allée en enrobé devant une maison" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Enrobé noir · Bordures courbes</span><h3>Accès en enrobé et massifs sculptés</h3><p>Un enrobé noir, lisse et résistant, dessine une entrée nette qui contraste avec la façade claire. Les bordures arrondies encadrent deux îlots plantés de buis taillés en boule et de graminées, couverts de paillage. Du gravier clair prend le relais sur la gauche pour le stationnement, et le tout reste cohérent, facile à déneiger et durable.</p><ul class="chips"><li>Enrobé à chaud</li><li>Bordures béton</li><li>Îlots plantés</li><li>Résistant au gel</li></ul><dl class="spec"><div><dt>Délai</dt><dd>1 à 2 semaines</dd></div><div><dt>Garantie</dt><dd>10 ans</dd></div></dl></div>
+</article>
+</div></div></section>
+
+<style>
+.ideas{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,32px);margin-top:clamp(40px,6vw,72px)}
+.ideas-t{margin-top:clamp(48px,6vw,80px);font:italic 400 clamp(1.8rem,3.4vw,2.8rem)/1.1 var(--disp)}
+.idea{display:flex;flex-direction:column;background:var(--sand);overflow:hidden}
+.idea svg{width:100%;height:150px;padding:30px;color:var(--brass);background:var(--paper);border-bottom:1px solid var(--line)}
+.idea .cap{padding:24px 24px 28px}
+.idea .cap h3{font-size:1.7rem}
+.idea.night{background:#0b1510;color:var(--paper)}
+.idea.night .cap p{color:rgba(248,244,234,.78)}
+.idea.night .chips li{border-color:rgba(248,244,234,.25)}
+.idea canvas{display:block;width:100%;height:150px;background:radial-gradient(ellipse at 50% 120%,#24432f,#0b1510 70%)}
+@media (max-width:900px){.ideas{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="jardins"><div class="sec-in">
+<div class="head"><span class="num">04</span><h2>Jardins &amp; terrasses</h2><p>Terrasses en bois, pergolas bioclimatiques, abris, plantations et lumières : nous composons des jardins du quotidien, pensés pour les quatre saisons, qui prolongent la maison au lieu de la border.</p></div>
+<div class="grid">
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/terrasse.jpg" data-cap="Terrasse en lames vieillies, coin ombragé" aria-label="Agrandir : Terrasse en lames vieillies, coin ombragé"><img src="img/terrasse.jpg" alt="Terrasse en bois avec fauteuil et chapeau" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Terrasse bois · Jardin d'été</span><h3>Terrasse en lames vieillies, coin ombragé</h3><p>Des lames de bois gris perle, à la finition légèrement veinée, composent une terrasse chaleureuse entre le gravier et la clôture. On y installe un fauteuil, un parasol, des jardinières en bois et des pots en zinc où fleurissent pélargoniums et aromatiques. Les lames sont posées sur lambourdes ventilées, avec des fixations invisibles pour une surface sans vis.</p><ul class="chips"><li>Lames vieillies</li><li>Fixations invisibles</li><li>Jardinières sur mesure</li><li>Ventilation sous lames</li></ul><dl class="spec"><div><dt>Délai</dt><dd>1 à 2 semaines</dd></div><div><dt>Garantie</dt><dd>25 ans</dd></div></dl></div>
+</article>
+<article class="card wide rv">
+<button class="ph" type="button" data-full="img/pergola.jpg" data-cap="Pergola à lames orientables sur terrasse minérale" aria-label="Agrandir : Pergola à lames orientables sur terrasse minérale"><img src="img/pergola.jpg" alt="Pergola bioclimatique sur terrasse" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Pergola bioclimatique · Aluminium</span><h3>Pergola à lames orientables sur terrasse minérale</h3><p>Une structure en aluminium anthracite aux lignes minimales, dont les lames pivotent pour doser soleil, ombre et aération, et se ferment à la première averse. Elle prolonge le salon sur une terrasse en gravillons lavés gris perle. Capteurs de pluie et de vent, éclairage LED dans les lames et télécommande : un salon d'extérieur utilisable d'avril à octobre.</p><ul class="chips"><li>Lames orientables</li><li>Capteur pluie/vent</li><li>LED intégrées</li><li>Aluminium thermolaqué</li></ul><dl class="spec"><div><dt>Délai</dt><dd>4 à 6 semaines</dd></div><div><dt>Garantie</dt><dd>10 ans moteur</dd></div></dl></div>
+</article>
+<article class="card  rv">
+<button class="ph" type="button" data-full="img/carport.jpg" data-cap="Carport aluminium et terrasse caillebotis" aria-label="Agrandir : Carport aluminium et terrasse caillebotis"><img src="img/carport.jpg" alt="Carport en aluminium devant une maison" loading="lazy"><span class="zoom" aria-hidden="true">Agrandir</span></button>
+<div class="cap"><span class="kick">Carport · Toit plat</span><h3>Carport aluminium et terrasse caillebotis</h3><p>Un abri de voiture aux lignes tendues, toit plat en aluminium et poteaux fins, qui s'adosse à la maison sans l'alourdir. L'évacuation des eaux est cachée dans un poteau, la sous-face reste lisse et propre. Au sol, un caillebotis en bois clair prolonge la terrasse jusqu'à l'espace voiture, avec massifs et pot de terre cuite pour adoucir le tout.</p><ul class="chips"><li>Toit plat étanche</li><li>Gouttière intégrée</li><li>Dimensions sur mesure</li><li>Option panneaux solaires</li></ul><dl class="spec"><div><dt>Délai</dt><dd>3 à 5 semaines</dd></div><div><dt>Garantie</dt><dd>10 ans</dd></div></dl></div>
+</article>
+</div>
+<h3 class="ideas-t rv">Et pour aller plus loin dans le jardin</h3>
+<div class="ideas">
+<article class="idea night rv"><canvas id="fly" aria-label="Lucioles lumineuses animées"></canvas><div class="cap"><span class="kick">Éclairage paysager</span><h3>La nuit, le jardin se révèle</h3><p>Spots encastrés dans les dalles, balises sur les cheminements, projecteurs dans les arbres et rubans LED sous les margelles : on dessine le jardin comme une scène. Variation de température de couleur, détecteurs de présence et programmation crépusculaire pilotée depuis un smartphone.</p><ul class="chips"><li>Basse tension 12 V</li><li>LED 2700 K</li><li>Scénarios horaires</li></ul></div></article>
+<article class="idea rv"><svg viewBox="0 0 120 60" aria-hidden="true"><path d="M5 52 C30 10 45 10 60 40 C75 8 95 12 115 52" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="40" r="3" fill="currentColor"/></svg><div class="cap"><span class="kick">Jardin sec</span><h3>Plantations méditerranéennes</h3><p>Oliviers, lavandes, cistes, graminées et agaves composent une palette argentée qui résiste à la sécheresse, demande peu d'eau et reste belle toute l'année. Paillage minéral, rocailles et gros galets structurent le dessin.</p><ul class="chips"><li>Faible arrosage</li><li>Floraison étalée</li><li>Sans traitement</li></ul></div></article>
+<article class="idea rv"><svg viewBox="0 0 120 60" aria-hidden="true"><path d="M60 8 C45 28 40 38 60 52 C80 38 75 28 60 8Z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 52h80M30 44h60" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><div class="cap"><span class="kick">Arrosage connecté</span><h3>Une pelouse verte, sans gaspillage</h3><p>Goutte-à-goutte pour les massifs, turbines escamotables pour la pelouse, sonde d'humidité et station météo : le système arrose la nuit, seulement quand c'est utile, et vous envoie un bilan mensuel de consommation.</p><ul class="chips"><li>Sonde d'humidité</li><li>Pilotage mobile</li><li>Récupération d'eau</li></ul></div></article>
+</div>
+</div></section>
+
+<style>
+.devis{margin-top:clamp(72px,10vw,130px);background:var(--ink);color:var(--paper);padding:clamp(56px,8vw,110px) clamp(16px,4vw,48px);scroll-margin-top:40px}
+.devis-in{max-width:1180px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,90px)}
+.devis h2{font-size:clamp(2.6rem,5.6vw,4.8rem);font-weight:300}
+.devis h2 em{color:var(--brass)}
+.devis p{color:rgba(248,244,234,.75);max-width:44ch}
+form{display:grid;gap:18px}
+label{display:grid;gap:6px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(248,244,234,.65)}
+input,select,textarea{font:400 1rem var(--body);color:var(--paper);background:transparent;border:0;border-bottom:1px solid rgba(248,244,234,.3);padding:10px 0;border-radius:0;text-transform:none;letter-spacing:0}
+select option{color:#111}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--brass)}
+form .b1{border:0;cursor:pointer;justify-self:start}
+#ok{min-height:1.4em;color:var(--brass);margin:0}
+@media (max-width:820px){.devis-in{grid-template-columns:1fr}}
+footer{background:#0b1510;color:rgba(248,244,234,.6);padding:36px clamp(16px,4vw,48px);font-size:.82rem}
+footer div{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+<section class="devis" id="devis"><div class="devis-in">
+<div><span class="eyebrow">Devis gratuit</span><h2>Parlons de votre <em>jardin</em></h2><p>Décrivez-nous votre projet. Un conseiller se déplace chez vous, prend les mesures et vous remet une proposition illustrée et chiffrée.</p></div>
+<form id="f" novalidate>
+<label for="n">Nom<input id="n" name="n" autocomplete="name" required></label>
+<label for="t">Téléphone<input id="t" name="t" autocomplete="tel"></label>
+<label for="p">Projet<select id="p"><option>Piscine ou spa</option><option>Clôture ou portail</option><option>Allée ou accès</option><option>Jardin, terrasse ou pergola</option></select></label>
+<label for="m">Message<textarea id="m" rows="3"></textarea></label>
+<button class="b1" type="submit">Envoyer ma demande</button>
+<p id="ok" role="status"></p>
+</form>
+</div></section>
+<footer><div><span>© Ethan Paysage · Site de démonstration, chiffres et délais donnés à titre d'exemple.</span><span>Piscines · Clôtures · Allées · Jardins</span></div></footer>
+
+<style>
+#lb{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;flex-direction:column;gap:14px;background:rgba(11,21,16,.94);padding:24px;cursor:zoom-out}
+#lb.on{display:flex;animation:fd .35s}
+#lb img{max-width:min(92vw,980px);max-height:78vh;object-fit:contain}
+#lb p{color:var(--paper);font:italic 1.5rem var(--disp);margin:0;text-align:center}
+@keyframes fd{from{opacity:0}}
+</style>
+<style>
+#tr{position:fixed;inset:0;z-index:90;background:var(--ink);visibility:hidden;opacity:0;pointer-events:none;overflow:hidden}
+#tr.in{visibility:visible;opacity:1;pointer-events:auto;transition:opacity .25s}
+#tr img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(36% 30% round 220px);transform:scale(1);transition:clip-path .85s cubic-bezier(.7,0,.2,1),transform 1.8s ease-out}
+#tr.go img{clip-path:inset(0 round 0);transform:scale(1.14)}
+#tr::after{content:"";position:absolute;inset:0;background:rgba(18,32,26,.38)}
+#tr h2{position:absolute;z-index:2;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;color:var(--paper);font-size:clamp(3rem,10vw,8rem);font-weight:300;font-style:italic;opacity:0;transition:opacity .5s .35s}
+#tr.go h2{opacity:1}
+#tr.in.out{opacity:0;transition:opacity .7s}
+.zin{animation:zin 1.8s cubic-bezier(.2,.7,.2,1)}
+@keyframes zin{from{transform:scale(1.22)}to{transform:scale(1)}}
+</style>
+<div id="tr" aria-hidden="true"><img alt=""><h2></h2></div>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie"><img alt=""><p></p></div>
+
+<script>
+(function(){
+var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+/* diaporama */
+var sl=$$("#slides .s"),dots=$("#dots"),cur=0,tm;
+sl.forEach(function(_,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","Photo "+(i+1));b.onclick=function(){go(i)};dots.appendChild(b)});
+function go(i){cur=i;sl.forEach(function(s,k){s.classList.toggle("on",k===i)});$$("#dots button").forEach(function(b,k){b.classList.remove("on");if(k===i){void b.offsetWidth;b.classList.add("on")}});clearTimeout(tm);tm=setTimeout(function(){go((cur+1)%sl.length)},6000)}
+go(0);
+/* header + onglets */
+var top=$("#top");addEventListener("scroll",function(){top.classList.toggle("sm",scrollY>60)},{passive:true});
+var links=$$(".tabs a");
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("on",a.dataset.s===e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});
+["piscines","clotures","allees","jardins"].forEach(function(id){so.observe($("#"+id))});
+/* apparition douce (visible par défaut, léger glissement) */
+var ro=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove("pre");ro.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"});
+$$(".rv").forEach(function(el){if(el.getBoundingClientRect().top>innerHeight){el.classList.add("pre");ro.observe(el)}});
+/* agrandissement */
+var lb=$("#lb"),li=$("img",lb),lp=$("p",lb);
+$$(".ph").forEach(function(b){b.onclick=function(){li.src=b.dataset.full;li.alt=b.dataset.cap;lp.textContent=b.dataset.cap;lb.classList.add("on")}});
+lb.onclick=function(){lb.classList.remove("on")};
+addEventListener("keydown",function(e){if(e.key==="Escape")lb.classList.remove("on")});
+/* transition zoom des onglets */
+var tr=$("#tr"),busy=false,TM={piscines:["piscine-famille","Piscines"],clotures:["portail","Clôtures"],allees:["allee-gravier","Allées"],jardins:["pergola","Jardins"]};
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+links.forEach(function(a){a.addEventListener("click",function(e){
+ if(rm)return;e.preventDefault();if(busy)return;busy=true;
+ var id=a.dataset.s,el=document.getElementById(id),d=TM[id];
+ $("img",tr).src="img/"+d[0]+".jpg";$("h2",tr).textContent=d[1];
+ tr.className="in";void tr.offsetWidth;tr.className="in go";
+ setTimeout(function(){
+  document.documentElement.style.scrollBehavior="auto";
+  var y=el.getBoundingClientRect().top+scrollY-58;scrollTo(0,y);
+  document.documentElement.style.scrollBehavior="";
+  var im=$(".ph img",el);if(im){im.classList.remove("zin");void im.offsetWidth;im.classList.add("zin")}
+  tr.className="in go out";
+ },1050);
+ setTimeout(function(){tr.className="";busy=false},1800);
+})});
+/* lucioles */
+var cv=$("#fly");if(cv){var c=cv.getContext("2d"),W,H,P=[];
+function rs(){W=cv.width=cv.clientWidth*devicePixelRatio;H=cv.height=cv.clientHeight*devicePixelRatio}
+rs();addEventListener("resize",rs);
+for(var i=0;i<38;i++)P.push({x:Math.random(),y:Math.random(),r:Math.random()*2+1,a:Math.random()*6.28,s:.0004+Math.random()*.0009,p:Math.random()*6.28});
+(function loop(t){c.clearRect(0,0,W,H);P.forEach(function(q){q.a+=.012;q.x+=Math.cos(q.a)*q.s;q.y+=Math.sin(q.a*.8)*q.s;if(q.x<0)q.x=1;if(q.x>1)q.x=0;if(q.y<0)q.y=1;if(q.y>1)q.y=0;var o=.35+.65*Math.abs(Math.sin(t/900+q.p)),x=q.x*W,y=q.y*H,R=q.r*5*devicePixelRatio;var g=c.createRadialGradient(x,y,0,x,y,R);g.addColorStop(0,"rgba(255,214,140,"+o+")");g.addColorStop(1,"rgba(255,214,140,0)");c.fillStyle=g;c.beginPath();c.arc(x,y,R,0,6.28);c.fill()});requestAnimationFrame(loop)})(0)}
+/* formulaire */
+$("#f").addEventListener("submit",function(e){e.preventDefault();var n=$("#n").value.trim();$("#ok").textContent=n?"Merci "+n+". Ceci est un site de démonstration : votre message n'a pas été envoyé.":"Indiquez votre nom pour continuer."});
+})();
+</script>
+</body>
+</html>
